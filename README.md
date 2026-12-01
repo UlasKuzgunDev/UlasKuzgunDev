@@ -33,9 +33,9 @@
 - Reverse Engineering
 - Open-Source Development
 
-### Languages & Technologies
+### Tech Stack
 
-**Programming & Scripting Languages**
+#### Languages
 
 - <img align="center" src="https://skillicons.dev/icons?i=python" height="24" /> &nbsp;Python
 - <img align="center" src="https://skillicons.dev/icons?i=js" height="24" /> &nbsp;JavaScript
@@ -43,18 +43,22 @@
 - <img align="center" src="https://skillicons.dev/icons?i=c" height="24" /> &nbsp;C
 - <img align="center" src="https://skillicons.dev/icons?i=ruby" height="24" /> &nbsp;Ruby
 - <img align="center" src="https://skillicons.dev/icons?i=bash" height="24" /> &nbsp;Shell
-
-**Web Technologies**
-
 - <img align="center" src="https://skillicons.dev/icons?i=html" height="24" /> &nbsp;HTML
 - <img align="center" src="https://skillicons.dev/icons?i=css" height="24" /> &nbsp;CSS
+
+#### Frameworks & Libraries
+
 - <img align="center" src="https://skillicons.dev/icons?i=rails" height="24" /> &nbsp;Ruby on Rails
 
-**Currently Learning**
+#### Tools
+
+\-
+
+### Currently Learning
 
 - <img align="center" src="https://skillicons.dev/icons?i=react" height="24" /> &nbsp;React
 
-**Future Learning Goals**
+### Learning Goals
 
 - <img align="center" src="https://skillicons.dev/icons?i=react" height="24" /> &nbsp;React Native
 - <img align="center" src="https://skillicons.dev/icons?i=kotlin" height="24" /> &nbsp;Kotlin
@@ -97,9 +101,9 @@
 - Tersine mühendislik
 - Açık kaynak geliştirme
 
-### Diller ve Teknolojiler
+### Kullandığım Teknolojiler
 
-**Programlama ve Betik Dilleri**
+#### Diller
 
 - <img align="center" src="https://skillicons.dev/icons?i=python" height="24" /> &nbsp;Python
 - <img align="center" src="https://skillicons.dev/icons?i=js" height="24" /> &nbsp;JavaScript
@@ -107,18 +111,22 @@
 - <img align="center" src="https://skillicons.dev/icons?i=c" height="24" /> &nbsp;C
 - <img align="center" src="https://skillicons.dev/icons?i=ruby" height="24" /> &nbsp;Ruby
 - <img align="center" src="https://skillicons.dev/icons?i=bash" height="24" /> &nbsp;Shell
-
-**Web Teknolojileri**
-
 - <img align="center" src="https://skillicons.dev/icons?i=html" height="24" /> &nbsp;HTML
 - <img align="center" src="https://skillicons.dev/icons?i=css" height="24" /> &nbsp;CSS
+
+#### Framework'ler & Kütüphaneler
+
 - <img align="center" src="https://skillicons.dev/icons?i=rails" height="24" /> &nbsp;Ruby on Rails
 
-**Öğreniyorum**
+#### Araçlar
+
+\-
+
+### Şu An Öğrendiklerim
 
 - <img align="center" src="https://skillicons.dev/icons?i=react" height="24" /> &nbsp;React
 
-**Öğrenme Hedefleri**
+### Öğrenme Hedeflerim
 
 - <img align="center" src="https://skillicons.dev/icons?i=react" height="24" /> &nbsp;React Native
 - <img align="center" src="https://skillicons.dev/icons?i=kotlin" height="24" /> &nbsp;Kotlin
