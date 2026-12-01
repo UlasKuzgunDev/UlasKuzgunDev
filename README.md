@@ -39,6 +39,7 @@
 
 - <img align="center" src="https://skillicons.dev/icons?i=python" height="24" /> &nbsp;Python
 - <img align="center" src="https://skillicons.dev/icons?i=js" height="24" /> &nbsp;JavaScript
+- <img align="center" src="https://skillicons.dev/icons?i=ts" height="24" /> &nbsp;TypeScript
 - <img align="center" src="https://skillicons.dev/icons?i=c" height="24" /> &nbsp;C
 - <img align="center" src="https://skillicons.dev/icons?i=ruby" height="24" /> &nbsp;Ruby
 - <img align="center" src="https://skillicons.dev/icons?i=bash" height="24" /> &nbsp;Shell
@@ -51,11 +52,10 @@
 
 **Currently Learning**
 
-- <img align="center" src="https://skillicons.dev/icons?i=ts" height="24" /> &nbsp;TypeScript
+- <img align="center" src="https://skillicons.dev/icons?i=react" height="24" /> &nbsp;React
 
 **Future Learning Goals**
 
-- <img align="center" src="https://skillicons.dev/icons?i=react" height="24" /> &nbsp;React
 - <img align="center" src="https://skillicons.dev/icons?i=react" height="24" /> &nbsp;React Native
 - <img align="center" src="https://skillicons.dev/icons?i=kotlin" height="24" /> &nbsp;Kotlin
 - <img align="center" src="https://skillicons.dev/icons?i=cpp" height="24" /> &nbsp;C++
@@ -103,6 +103,7 @@
 
 - <img align="center" src="https://skillicons.dev/icons?i=python" height="24" /> &nbsp;Python
 - <img align="center" src="https://skillicons.dev/icons?i=js" height="24" /> &nbsp;JavaScript
+- <img align="center" src="https://skillicons.dev/icons?i=ts" height="24" /> &nbsp;TypeScript
 - <img align="center" src="https://skillicons.dev/icons?i=c" height="24" /> &nbsp;C
 - <img align="center" src="https://skillicons.dev/icons?i=ruby" height="24" /> &nbsp;Ruby
 - <img align="center" src="https://skillicons.dev/icons?i=bash" height="24" /> &nbsp;Shell
@@ -115,11 +116,10 @@
 
 **Öğreniyorum**
 
-- <img align="center" src="https://skillicons.dev/icons?i=ts" height="24" /> &nbsp;TypeScript
+- <img align="center" src="https://skillicons.dev/icons?i=react" height="24" /> &nbsp;React
 
 **Öğrenme Hedefleri**
 
-- <img align="center" src="https://skillicons.dev/icons?i=react" height="24" /> &nbsp;React
 - <img align="center" src="https://skillicons.dev/icons?i=react" height="24" /> &nbsp;React Native
 - <img align="center" src="https://skillicons.dev/icons?i=kotlin" height="24" /> &nbsp;Kotlin
 - <img align="center" src="https://skillicons.dev/icons?i=cpp" height="24" /> &nbsp;C++
