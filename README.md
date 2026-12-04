@@ -141,10 +141,10 @@
 <h3 align="center">GitHub Stats</h3>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=UlasKuzgunDev&show_icons=true&theme=dark&hide_border=true&count_private=true" height="165" alt="GitHub stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=UlasKuzgunDev&layout=compact&theme=dark&hide_border=true" height="165" alt="Top languages" />
+  <img src="https://github-readme-stats.vercel.app/api?username=UlasKuzgunDev&show_icons=true&bg_color=000000&title_color=30E62B&icon_color=30E62B&text_color=30E62B&hide_border=true&count_private=true" height="165" alt="GitHub stats" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=UlasKuzgunDev&layout=compact&bg_color=000000&title_color=30E62B&icon_color=30E62B&text_color=30E62B&hide_border=true" height="165" alt="Top languages" />
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=UlasKuzgunDev&theme=dark&hide_border=true" alt="GitHub streak" />
+  <img src="https://streak-stats.demolab.com?user=UlasKuzgunDev&theme=hacker&hide_border=true" alt="GitHub streak" />
 </p>
