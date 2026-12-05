@@ -4,7 +4,7 @@
 
 # Ulaş Kuzgun
 
-Her şeyin kaynak kodunu okumak istiyorum.
+Her şeyin kaynak kodunu merak eden biri.
 
 ### Öne Çıkan Projeler
 
