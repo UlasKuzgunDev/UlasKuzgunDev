@@ -1,150 +1,30 @@
-<a href="https://github.com/UlasKuzgunDev">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1200&color=30E62B&vCenter=true&width=520&lines=Hello+World!;I'm+Ula%C5%9F+Kuzgun" alt="Typing header" />
-</a>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=900&color=30E62B&vCenter=true&width=220&height=40&repeat=false&lines=%24+whoami" alt="$ whoami" />
 
-## 🇬🇧 English
+English | [Türkçe](README.tr.md)
 
-<table>
-<tr>
-<td valign="bottom">
-<h1>Ulaş Kuzgun</h1>
-</td>
-<td valign="bottom" align="center">
-  <img src="profile.jpg" alt="Profile picture" width="100" />
-</td>
-</tr>
-</table>
+# Ulaş Kuzgun
 
-<p>
-  I'm curious, always eager to learn, and constantly working to improve myself. On my GitHub profile, I share projects I've built and experimented with across different areas. I aim to keep learning and gaining experience so I can develop bigger and more useful projects in the future.
-</p>
+### Featured Projects
 
-### Interests
+<a href="https://github.com/UlasKuzgunDev/pytermkit"><img src="https://raw.githubusercontent.com/UlasKuzgunDev/pytermkit/HEAD/logo.jpg" align="left" height="80" alt="pytermkit logo" /></a>
 
-- Software Development
-- Web Development
-- Mobile App Development
-- Game Development
-- Low-Level Programming
-- Operating Systems
-- Networking
-- Cybersecurity
-- Developer Tools & Automation
-- Reverse Engineering
-- Open-Source Development
+**[pytermkit](https://github.com/UlasKuzgunDev/pytermkit)**<br>
+I didn't want to install a package just to color some text, so I wrote my own. It's a single file with no dependencies.<br>
+<sub>Python · standard library only</sub>
 
-### Tech Stack
+<br clear="left">
 
-#### Languages
+### Tools
 
-- <img align="center" src="https://skillicons.dev/icons?i=python" height="24" /> &nbsp;Python
-- <img align="center" src="https://skillicons.dev/icons?i=js" height="24" /> &nbsp;JavaScript
-- <img align="center" src="https://skillicons.dev/icons?i=ts" height="24" /> &nbsp;TypeScript
-- <img align="center" src="https://skillicons.dev/icons?i=c" height="24" /> &nbsp;C
-- <img align="center" src="https://skillicons.dev/icons?i=ruby" height="24" /> &nbsp;Ruby
-- <img align="center" src="https://skillicons.dev/icons?i=bash" height="24" /> &nbsp;Shell
-- <img align="center" src="https://skillicons.dev/icons?i=html" height="24" /> &nbsp;HTML
-- <img align="center" src="https://skillicons.dev/icons?i=css" height="24" /> &nbsp;CSS
+<img src="https://skillicons.dev/icons?i=py,c,ruby,rails,js,ts,bash,html,css" alt="Python, C, Ruby, Rails, JavaScript, TypeScript, Bash, HTML, CSS" />
 
-#### Frameworks & Libraries
+### Now
 
-- <img align="center" src="https://skillicons.dev/icons?i=rails" height="24" /> &nbsp;Ruby on Rails
+- Working on LensBattle, a photo contest web app built with Rails, together with a classmate.
+- Going deeper into C.
 
-#### Tools
+### Contact
 
-\-
+[Bionluk](https://bionluk.com/ulaskuzgundev) · [Email](mailto:ulaskuzgun.dev@proton.me)
 
-### Currently Learning
-
-- <img align="center" src="https://skillicons.dev/icons?i=react" height="24" /> &nbsp;React
-
-### Learning Goals
-
-- <img align="center" src="https://skillicons.dev/icons?i=react" height="24" /> &nbsp;React Native
-- <img align="center" src="https://skillicons.dev/icons?i=kotlin" height="24" /> &nbsp;Kotlin
-- <img align="center" src="https://skillicons.dev/icons?i=cpp" height="24" /> &nbsp;C++
-- <img align="center" src="https://api.iconify.design/vscode-icons/file-type-assembly.svg" height="24" /> &nbsp;x86-64 Assembly
-- <img align="center" src="https://skillicons.dev/icons?i=rust" height="24" /> &nbsp;Rust
-
-<br>
-
----
-
-## 🇹🇷 Türkçe
-
-<table>
-<tr>
-<td valign="bottom">
-<h1>Ulaş Kuzgun</h1>
-</td>
-<td valign="bottom" align="center">
-  <img src="profile.jpg" alt="Profil fotoğrafı" width="100" />
-</td>
-</tr>
-</table>
-
-<p>
-  Kendimi sürekli geliştirmeye çalışan, meraklı, öğrenmeye açık biriyim. GitHub profilimde farklı alanlarda geliştirdiğim ve denediğim projelere yer veriyorum. Öğrenmeye ve deneyim kazanmaya devam ederek ileride daha büyük ve daha kullanışlı projeler geliştirmeyi hedefliyorum.
-</p>
-
-### İlgi Alanlarım
-
-- Yazılım geliştirme
-- Web geliştirme
-- Mobil uygulama geliştirme
-- Oyun geliştirme
-- Düşük seviye programlama
-- İşletim sistemleri
-- Networking
-- Siber güvenlik
-- Geliştirici araçları & Otomasyon
-- Tersine mühendislik
-- Açık kaynak geliştirme
-
-### Kullandığım Teknolojiler
-
-#### Diller
-
-- <img align="center" src="https://skillicons.dev/icons?i=python" height="24" /> &nbsp;Python
-- <img align="center" src="https://skillicons.dev/icons?i=js" height="24" /> &nbsp;JavaScript
-- <img align="center" src="https://skillicons.dev/icons?i=ts" height="24" /> &nbsp;TypeScript
-- <img align="center" src="https://skillicons.dev/icons?i=c" height="24" /> &nbsp;C
-- <img align="center" src="https://skillicons.dev/icons?i=ruby" height="24" /> &nbsp;Ruby
-- <img align="center" src="https://skillicons.dev/icons?i=bash" height="24" /> &nbsp;Shell
-- <img align="center" src="https://skillicons.dev/icons?i=html" height="24" /> &nbsp;HTML
-- <img align="center" src="https://skillicons.dev/icons?i=css" height="24" /> &nbsp;CSS
-
-#### Framework'ler & Kütüphaneler
-
-- <img align="center" src="https://skillicons.dev/icons?i=rails" height="24" /> &nbsp;Ruby on Rails
-
-#### Araçlar
-
-\-
-
-### Şu An Öğrendiklerim
-
-- <img align="center" src="https://skillicons.dev/icons?i=react" height="24" /> &nbsp;React
-
-### Öğrenme Hedeflerim
-
-- <img align="center" src="https://skillicons.dev/icons?i=react" height="24" /> &nbsp;React Native
-- <img align="center" src="https://skillicons.dev/icons?i=kotlin" height="24" /> &nbsp;Kotlin
-- <img align="center" src="https://skillicons.dev/icons?i=cpp" height="24" /> &nbsp;C++
-- <img align="center" src="https://api.iconify.design/vscode-icons/file-type-assembly.svg" height="24" /> &nbsp;x86-64 Assembly
-- <img align="center" src="https://skillicons.dev/icons?i=rust" height="24" /> &nbsp;Rust
-
-<br>
-
----
-
-<h3 align="center">GitHub Stats</h3>
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=UlasKuzgunDev&show_icons=true&bg_color=000000&title_color=30E62B&icon_color=30E62B&text_color=30E62B&hide_border=true&count_private=true" height="165" alt="GitHub stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=UlasKuzgunDev&layout=compact&bg_color=000000&title_color=30E62B&icon_color=30E62B&text_color=30E62B&hide_border=true" height="165" alt="Top languages" />
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=UlasKuzgunDev&theme=hacker&hide_border=true" alt="GitHub streak" />
-</p>
+<img src="cursor.svg" alt="$ _" />
