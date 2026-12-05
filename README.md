@@ -4,7 +4,7 @@ English | [Türkçe](README.tr.md)
 
 # Ulaş Kuzgun
 
-Wants to read the source code of everything.
+Someone curious about the source code of everything.
 
 ### Featured Projects
 
