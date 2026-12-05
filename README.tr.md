@@ -4,6 +4,8 @@
 
 # Ulaş Kuzgun
 
+Her şeyin kaynak kodunu okumak istiyorum.
+
 ### Öne Çıkan Projeler
 
 <a href="https://github.com/UlasKuzgunDev/pytermkit"><img src="https://raw.githubusercontent.com/UlasKuzgunDev/pytermkit/HEAD/logo.jpg" align="left" height="80" alt="pytermkit logo" /></a>
