@@ -12,7 +12,7 @@ Her şeyin kaynak kodunu merak eden biri.
 
 **[pytermkit](https://github.com/UlasKuzgunDev/pytermkit)**<br>
 Sadece biraz renkli yazı için paket kurmak istemedim, ben de kendiminkini yazdım. Bağımlılığı olmayan tek bir dosya.<br>
-<sub>Python · sadece standart kütüphane</sub>
+<sub>Python · MIT</sub>
 
 <br clear="left">
 
