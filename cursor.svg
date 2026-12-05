@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="80" height="40" viewBox="0 0 80 40">
+  <style>
+    text { font-family: 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace; font-size: 22px; font-weight: 500; fill: #30E62B; }
+    .cursor { fill: #30E62B; animation: blink 1.06s steps(1, end) infinite; }
+    @keyframes blink { 50% { opacity: 0; } }
+  </style>
+  <text x="2" y="27">$</text>
+  <rect class="cursor" x="29" y="25" width="13" height="3" />
+</svg>
