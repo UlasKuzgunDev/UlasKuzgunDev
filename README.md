@@ -12,7 +12,7 @@ Someone curious about the source code of everything.
 
 **[pytermkit](https://github.com/UlasKuzgunDev/pytermkit)**<br>
 I didn't want to install a package just to color some text, so I wrote my own. It's a single file with no dependencies.<br>
-<sub>Python · standard library only</sub>
+<sub>Python · MIT</sub>
 
 <br clear="left">
 
