@@ -4,6 +4,8 @@ English | [Türkçe](README.tr.md)
 
 # Ulaş Kuzgun
 
+Wants to read the source code of everything.
+
 ### Featured Projects
 
 <a href="https://github.com/UlasKuzgunDev/pytermkit"><img src="https://raw.githubusercontent.com/UlasKuzgunDev/pytermkit/HEAD/logo.jpg" align="left" height="80" alt="pytermkit logo" /></a>
