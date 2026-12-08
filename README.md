@@ -16,6 +16,10 @@ I didn't want to install a package just to color some text, so I wrote my own. I
 
 <br clear="left">
 
+**[SpeedTypingPractice](https://github.com/UlasKuzgunDev/SpeedTypingPractice)**<br>
+I made it for my girlfriend, so she could get used to a keyboard. My first vibecoding project, built with Claude in three prompts.<br>
+<sub>JavaScript · MIT · [Live](https://ulaskuzgundev.github.io/SpeedTypingPractice/)</sub>
+
 ### Tools
 
 <img src="https://skillicons.dev/icons?i=py,c,ruby,rails,js,ts,bash,html,css" alt="Python, C, Ruby, Rails, JavaScript, TypeScript, Bash, HTML, CSS" />
