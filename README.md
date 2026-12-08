@@ -8,7 +8,7 @@ Someone curious about the source code of everything.
 
 ### Featured Projects
 
-<a href="https://github.com/UlasKuzgunDev/pytermkit"><img src="https://raw.githubusercontent.com/UlasKuzgunDev/pytermkit/HEAD/logo.jpg" align="left" height="80" alt="pytermkit logo" /></a>
+<a href="https://github.com/UlasKuzgunDev/pytermkit"><img src="https://raw.githubusercontent.com/UlasKuzgunDev/pytermkit/HEAD/logo.png" align="left" height="80" alt="pytermkit logo" /></a>
 
 **[pytermkit](https://github.com/UlasKuzgunDev/pytermkit)**<br>
 I didn't want to install a package just to color some text, so I wrote my own. It's a single file with no dependencies.<br>
