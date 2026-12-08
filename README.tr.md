@@ -8,7 +8,7 @@ Her şeyin kaynak kodunu merak eden biri.
 
 ### Öne Çıkan Projeler
 
-<a href="https://github.com/UlasKuzgunDev/pytermkit"><img src="https://raw.githubusercontent.com/UlasKuzgunDev/pytermkit/HEAD/logo.jpg" align="left" height="80" alt="pytermkit logo" /></a>
+<a href="https://github.com/UlasKuzgunDev/pytermkit"><img src="https://raw.githubusercontent.com/UlasKuzgunDev/pytermkit/HEAD/logo.png" align="left" height="80" alt="pytermkit logo" /></a>
 
 **[pytermkit](https://github.com/UlasKuzgunDev/pytermkit)**<br>
 Sadece biraz renkli yazı için paket kurmak istemedim, ben de kendiminkini yazdım. Bağımlılığı olmayan tek bir dosya.<br>
