@@ -16,6 +16,10 @@ Sadece biraz renkli yazı için paket kurmak istemedim, ben de kendiminkini yazd
 
 <br clear="left">
 
+**[SpeedTypingPractice](https://github.com/UlasKuzgunDev/SpeedTypingPractice)**<br>
+Kız arkadaşım klavyeye alışsın diye yaptım. İlk vibecoding projem, Claude ile üç promptla yapıldı.<br>
+<sub>JavaScript · MIT · [Site](https://ulaskuzgundev.github.io/SpeedTypingPractice/)</sub>
+
 ### Araçlar
 
 <img src="https://skillicons.dev/icons?i=py,c,ruby,rails,js,ts,bash,html,css" alt="Python, C, Ruby, Rails, JavaScript, TypeScript, Bash, HTML, CSS" />
