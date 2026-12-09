@@ -36,4 +36,11 @@ Kız arkadaşım klavyeye alışsın diye yaptım. İlk vibe coding projem, Clau
 
 [Bionluk](https://bionluk.com/ulaskuzgundev) · [E-posta](mailto:ulaskuzgun.dev@proton.me)
 
+### İstatistikler
+
+<img src="https://github-readme-stats.vercel.app/api?username=UlasKuzgunDev&show_icons=true&count_private=true&hide_border=true&bg_color=00000000&title_color=30E62B&icon_color=30E62B&text_color=30E62B" height="165" alt="GitHub stats" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=UlasKuzgunDev&layout=compact&hide_border=true&bg_color=00000000&title_color=30E62B&text_color=30E62B" height="165" alt="Top languages" />
+
+<img src="https://streak-stats.demolab.com?user=UlasKuzgunDev&hide_border=true&background=00000000&ring=30E62B&fire=30E62B&currStreakNum=30E62B&currStreakLabel=30E62B&sideNums=30E62B&sideLabels=30E62B&dates=30E62B&stroke=30E62B" alt="GitHub streak" />
+
 <img src="cursor.svg" alt="$ _" />
