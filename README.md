@@ -18,7 +18,7 @@ I didn't want to install a package just to color some text, so I wrote my own. I
 
 <a href="https://github.com/UlasKuzgunDev/SpeedTypingPractice"><img src="https://raw.githubusercontent.com/UlasKuzgunDev/SpeedTypingPractice/HEAD/logo.png" align="left" height="80" alt="SpeedTypingPractice logo" /></a>
 **[SpeedTypingPractice](https://github.com/UlasKuzgunDev/SpeedTypingPractice)**<br>
-I made it for my girlfriend, so she could get used to a keyboard. My first vibecoding project, built with Claude in three prompts.<br>
+I made it for my girlfriend, so she could get used to a keyboard. My first vibe coding project, built with Claude in three prompts.<br>
 <sub>JavaScript · MIT · [Live](https://ulaskuzgundev.github.io/SpeedTypingPractice/)</sub>
 
 <br clear="left">

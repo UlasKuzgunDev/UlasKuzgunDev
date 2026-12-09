@@ -18,7 +18,7 @@ Sadece biraz renkli yazı için paket kurmak istemedim, ben de kendiminkini yazd
 
 <a href="https://github.com/UlasKuzgunDev/SpeedTypingPractice"><img src="https://raw.githubusercontent.com/UlasKuzgunDev/SpeedTypingPractice/HEAD/logo.png" align="left" height="80" alt="SpeedTypingPractice logo" /></a>
 **[SpeedTypingPractice](https://github.com/UlasKuzgunDev/SpeedTypingPractice)**<br>
-Kız arkadaşım klavyeye alışsın diye yaptım. İlk vibecoding projem, Claude ile üç promptla yapıldı.<br>
+Kız arkadaşım klavyeye alışsın diye yaptım. İlk vibe coding projem, Claude ile üç promptla yapıldı.<br>
 <sub>JavaScript · MIT · [Site](https://ulaskuzgundev.github.io/SpeedTypingPractice/)</sub>
 
 <br clear="left">
