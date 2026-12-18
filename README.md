@@ -5,11 +5,12 @@ English | [Türkçe](README.tr.md)
 # Ulaş Kuzgun
 
 Someone curious about the source code of everything.
+<!-- Just like operating systems, web sites, computer programs, people, societies, the workings of the universe... --> 
 
 ### Featured Projects
+<!-- The ones I embrace the most -->
 
 <a href="https://github.com/UlasKuzgunDev/pytermkit"><img src="https://raw.githubusercontent.com/UlasKuzgunDev/pytermkit/HEAD/logo.png" align="left" height="80" alt="pytermkit logo" /></a>
-
 **[pytermkit](https://github.com/UlasKuzgunDev/pytermkit)**<br>
 I didn't want to install a package just to color some text, so I wrote my own. It's a single file with no dependencies.<br>
 <sub>Python · MIT</sub>
@@ -31,23 +32,24 @@ I made it for trying a tattoo design on a 3D body before getting it. It runs in 
 <br clear="left">
 
 ### Tools
-
+<!-- Python is my main language -->
 <img src="https://skillicons.dev/icons?i=py,c,ruby,rails,js,ts,bash,html,css" alt="Python, C, Ruby, Rails, JavaScript, TypeScript, Bash, HTML, CSS" />
 
 ### Now
 
 - Working on LensBattle, a photo contest web app built with Rails, together with a classmate.
-- Going deeper into C.
+- Going deeper into C. <!-- I love low level -->
+- A water fight game.
 
 ### Contact
-
+<!-- I need income -->
 [Bionluk](https://bionluk.com/ulaskuzgundev) · [Email](mailto:ulaskuzgun.dev@proton.me)
 
 ### Stats
-
+<!-- Improving myself gives me great pleasure, and it's nice to track my progress -->
 <img src="https://github-readme-stats.vercel.app/api?username=UlasKuzgunDev&show_icons=true&count_private=true&hide_border=true&bg_color=00000000&title_color=30E62B&icon_color=30E62B&text_color=30E62B" height="165" alt="GitHub stats" />
 <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=UlasKuzgunDev&layout=compact&hide_border=true&bg_color=00000000&title_color=30E62B&text_color=30E62B" height="165" alt="Top languages" />
 
 <img src="https://streak-stats.demolab.com?user=UlasKuzgunDev&hide_border=true&background=00000000&ring=30E62B&fire=30E62B&currStreakNum=30E62B&currStreakLabel=30E62B&sideNums=30E62B&sideLabels=30E62B&dates=30E62B&stroke=30E62B" alt="GitHub streak" />
-
+<!-- I use arch btw -->
 <img src="cursor.svg" alt="$ _" />
