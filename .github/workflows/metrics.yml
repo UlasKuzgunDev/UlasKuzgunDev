@@ -14,20 +14,14 @@ jobs:
           filename: metrics.svg
           token: ${{ secrets.METRICS_TOKEN }}
           base: ""
-          debug: yes
           config_timezone: Europe/Istanbul
-          config_order: wakatime, languages, isocalendar, achievements
+          config_order: wakatime, languages
           repositories_skipped: UlasKuzgunDev/tattool, UlasKuzgunDev/SpeedTypingPractice, UlasKuzgunDev/SuSavasi
 
           plugin_languages: yes
+          plugin_languages_sections: most-used, recently-used
+          plugin_languages_recent_days: 14
           plugin_languages_details: percentage
-
-          plugin_isocalendar: yes
-          plugin_isocalendar_duration: full-year
-
-          plugin_achievements: yes
-          plugin_achievements_threshold: C
-          plugin_achievements_display: compact
 
           plugin_wakatime: yes
           plugin_wakatime_token: ${{ secrets.WAKATIME_TOKEN }}
@@ -35,9 +29,12 @@ jobs:
           plugin_wakatime_days: 7
 
           extras_css: |
-            h2, h2 *, .field, .field *, section, section * {
+            h2, h2 span, .field, .field span, section, section span, section div {
               color: #30E62B !important;
             }
             h2 svg, .field svg {
+              fill: #30E62B !important;
+            }
+            text {
               fill: #30E62B !important;
             }
