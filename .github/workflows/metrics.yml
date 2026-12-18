@@ -29,16 +29,12 @@ jobs:
           plugin_wakatime_days: 7
 
           extras_css: |
-            h2, h2 span, .field, .field span, section, section span, section div {
+            h2, h2 span, h3, .field, .field span, section, section span, section div {
               color: #30E62B !important;
             }
             h2 svg, .field svg {
               fill: #30E62B !important;
             }
             text {
-              fill: #30E62B !important;
-            }
-            a, a span, a div {
-              color: #30E62B !important;
               fill: #30E62B !important;
             }
