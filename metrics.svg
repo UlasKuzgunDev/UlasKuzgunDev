@@ -11,6 +11,10 @@ h2 svg, .field svg {
 }
 text {
  fill: #30E62B !important;
+}
+a, a span, a div {
+ color: #30E62B !important;
+ fill: #30E62B !important;
 }</style>
     <foreignObject x="0" y="0" width="100%" height="100%">
         <div xmlns="http://www.w3.org/1999/xhtml" xmlns:xlink="http://www.w3.org/1999/xlink" class="items-wrapper">
