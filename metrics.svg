@@ -27,7 +27,7 @@ text {
                             <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
                                 <path fill-rule="evenodd" d="M1.643 3.143L.427 1.927A.25.25 0 000 2.104V5.75c0 .138.112.25.25.25h3.646a.25.25 0 00.177-.427L2.715 4.215a6.5 6.5 0 11-1.18 4.458.75.75 0 10-1.493.154 8.001 8.001 0 101.6-5.684zM7.75 4a.75.75 0 01.75.75v2.992l2.028.812a.75.75 0 01-.557 1.392l-2.5-1A.75.75 0 017 8.25v-3.5A.75.75 0 017.75 4z"/>
                             </svg>
-                            ~17 coding hours recorded
+                            ~18 coding hours recorded
                         </div>
                     </section>
                     <section class="largeable-column-fields">
@@ -45,28 +45,28 @@ text {
                         <div class="chart-bars horizontal">
                             <div class="entry">
                                 <span class="name">Ruby</span>
-                                <div class="bar" style="width: 23.96%; background-color: var(--color-calendar-graph-day-L2-bg)"></div>
-                                <span class="value">30%</span>
-                            </div>
-                            <div class="entry">
-                                <span class="name">ERB</span>
-                                <div class="bar" style="width: 19.831999999999997%; background-color: var(--color-calendar-graph-day-L1-bg)"></div>
-                                <span class="value">25%</span>
+                                <div class="bar" style="width: 21.448%; background-color: var(--color-calendar-graph-day-L2-bg)"></div>
+                                <span class="value">27%</span>
                             </div>
                             <div class="entry">
                                 <span class="name">Markdown</span>
-                                <div class="bar" style="width: 15.175999999999998%; background-color: var(--color-calendar-graph-day-L1-bg)"></div>
-                                <span class="value">19%</span>
+                                <div class="bar" style="width: 18.792%; background-color: var(--color-calendar-graph-day-L1-bg)"></div>
+                                <span class="value">23%</span>
+                            </div>
+                            <div class="entry">
+                                <span class="name">ERB</span>
+                                <div class="bar" style="width: 17.752000000000002%; background-color: var(--color-calendar-graph-day-L1-bg)"></div>
+                                <span class="value">22%</span>
                             </div>
                             <div class="entry">
                                 <span class="name">Unity3D Asset</span>
-                                <div class="bar" style="width: 7.672%; background-color: var(--color-calendar-graph-day-L1-bg)"></div>
-                                <span class="value">10%</span>
+                                <div class="bar" style="width: 6.872%; background-color: var(--color-calendar-graph-day-L1-bg)"></div>
+                                <span class="value">9%</span>
                             </div>
                             <div class="entry">
                                 <span class="name">C#</span>
-                                <div class="bar" style="width: 6.408%; background-color: var(--color-calendar-graph-day-L1-bg)"></div>
-                                <span class="value">8%</span>
+                                <div class="bar" style="width: 5.736%; background-color: var(--color-calendar-graph-day-L1-bg)"></div>
+                                <span class="value">7%</span>
                             </div>
                         </div>
                     </section>
@@ -87,13 +87,13 @@ text {
                         <rect x="0" y="0" width="460" height="8" fill="white" rx="5"/>
                     </mask>
                     <rect mask="url(#languages-bar)" x="0" y="0" width="0" height="8" fill="#d1d5da"/>
-                    <rect mask="url(#languages-bar)" x="0" y="0" width="214.8562535973907" height="8" fill="#3572A5"/>
-                    <rect mask="url(#languages-bar)" x="214.8562535973907" y="0" width="73.05045940011512" height="8" fill="#701516"/>
-                    <rect mask="url(#languages-bar)" x="287.90671299750585" y="0" width="64.47786139120426" height="8" fill="#e34c26"/>
-                    <rect mask="url(#languages-bar)" x="352.38457438871006" y="0" width="59.706154469291604" height="8" fill="#f1e05a"/>
-                    <rect mask="url(#languages-bar)" x="412.0907288580017" y="0" width="38.45607452727622" height="8" fill="#663399"/>
-                    <rect mask="url(#languages-bar)" x="450.5468033852779" y="0" width="5.5522820780660425" height="8" fill="#384d54"/>
-                    <rect mask="url(#languages-bar)" x="456.09908546334395" y="0" width="3.9009145366560785" height="8" fill="#89e051"/>
+                    <rect mask="url(#languages-bar)" x="0" y="0" width="204.3679587317809" height="8" fill="#3572A5"/>
+                    <rect mask="url(#languages-bar)" x="204.3679587317809" y="0" width="86.80568735755246" height="8" fill="#701516"/>
+                    <rect mask="url(#languages-bar)" x="291.1736460893334" y="0" width="66.43063970606127" height="8" fill="#e34c26"/>
+                    <rect mask="url(#languages-bar)" x="357.6042857953946" y="0" width="56.79157440526884" height="8" fill="#f1e05a"/>
+                    <rect mask="url(#languages-bar)" x="414.3958602006635" y="0" width="36.61240479840378" height="8" fill="#663399"/>
+                    <rect mask="url(#languages-bar)" x="451.00826499906725" y="0" width="5.281245184157806" height="8" fill="#384d54"/>
+                    <rect mask="url(#languages-bar)" x="456.28951018322505" y="0" width="3.710489816774947" height="8" fill="#89e051"/>
                 </svg>
                 <div class="row fill-width">
                     <section>
@@ -105,7 +105,7 @@ text {
                                 Python
                             </div>
                             <small>
-                                <div>46.71%</div>
+                                <div>44.43%</div>
                             </small>
                         </div>
                         <div class="field language details">
@@ -116,7 +116,7 @@ text {
                                 HTML
                             </div>
                             <small>
-                                <div>14.02%</div>
+                                <div>14.44%</div>
                             </small>
                         </div>
                         <div class="field language details">
@@ -127,7 +127,7 @@ text {
                                 CSS
                             </div>
                             <small>
-                                <div>8.36%</div>
+                                <div>7.96%</div>
                             </small>
                         </div>
                         <div class="field language details">
@@ -138,7 +138,7 @@ text {
                                 Shell
                             </div>
                             <small>
-                                <div>0.85%</div>
+                                <div>0.81%</div>
                             </small>
                         </div>
                     </section>
@@ -151,7 +151,7 @@ text {
                                 Ruby
                             </div>
                             <small>
-                                <div>15.88%</div>
+                                <div>18.87%</div>
                             </small>
                         </div>
                         <div class="field language details">
@@ -162,7 +162,7 @@ text {
                                 JavaScript
                             </div>
                             <small>
-                                <div>12.98%</div>
+                                <div>12.35%</div>
                             </small>
                         </div>
                         <div class="field language details">
@@ -173,7 +173,7 @@ text {
                                 Dockerfile
                             </div>
                             <small>
-                                <div>1.21%</div>
+                                <div>1.15%</div>
                             </small>
                         </div>
                     </section>
